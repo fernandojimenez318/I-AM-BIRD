@@ -1,0 +1,40 @@
+{
+  "placeholderImages": [
+    {
+      "id": "hero-bg-1",
+      "description": "Gaming combat scene 1",
+      "imageUrl": "https://picsum.photos/seed/aiambird1/1200/600",
+      "imageHint": "gaming combat"
+    },
+    {
+      "id": "hero-bg-2",
+      "description": "Cyberpunk cityscape",
+      "imageUrl": "https://picsum.photos/seed/aiambird2/1200/600",
+      "imageHint": "cyberpunk city"
+    },
+    {
+      "id": "hero-bg-3",
+      "description": "Advanced tactical gear",
+      "imageUrl": "https://picsum.photos/seed/aiambird3/1200/600",
+      "imageHint": "tactical gear"
+    },
+    {
+      "id": "product-1-thumb",
+      "description": "Bloodstrike injector demo",
+      "imageUrl": "https://picsum.photos/seed/product1/400/300",
+      "imageHint": "gaming software"
+    },
+    {
+      "id": "product-2-thumb",
+      "description": "Warzone external panel",
+      "imageUrl": "https://picsum.photos/seed/product2/400/300",
+      "imageHint": "warzone gameplay"
+    },
+    {
+      "id": "product-3-thumb",
+      "description": "Antiban bypass shield",
+      "imageUrl": "https://picsum.photos/seed/product3/400/300",
+      "imageHint": "security shield"
+    }
+  ]
+}

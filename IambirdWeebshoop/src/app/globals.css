@@ -1,0 +1,147 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 0%;
+    --foreground: 0 0% 100%;
+    --card: 0 0% 0%;
+    --card-foreground: 0 0% 100%;
+    --popover: 0 0% 2%;
+    --popover-foreground: 0 0% 100%;
+    --primary: 0 100% 50%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 0 0% 5%;
+    --secondary-foreground: 0 0% 100%;
+    --muted: 0 0% 10%;
+    --muted-foreground: 0 0% 50%;
+    --accent: 322 89% 51%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 0 0% 8%;
+    --input: 0 0% 8%;
+    --ring: 0 100% 50%;
+    --radius: 0rem;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-body antialiased selection:bg-primary selection:text-white;
+  }
+}
+
+.glow-red {
+  box-shadow: 0 0 25px rgba(255, 0, 0, 0.4);
+}
+
+.glow-red-intense {
+  box-shadow: 0 0 40px rgba(255, 0, 0, 0.8), 0 0 100px rgba(255, 0, 0, 0.2);
+}
+
+.glow-green {
+  box-shadow: 0 0 25px rgba(0, 255, 0, 0.5);
+}
+
+.glow-green-intense {
+  box-shadow: 0 0 40px rgba(0, 255, 0, 0.8), 0 0 100px rgba(0, 255, 0, 0.2);
+}
+
+.text-glow-red {
+  text-shadow: 0 0 20px rgba(255, 0, 0, 0.8);
+}
+
+.animate-marquee {
+  animation: marquee 35s linear infinite;
+}
+
+@keyframes marquee {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.animate-pulse-slow {
+  animation: pulse-glow 3s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+@keyframes pulse-glow {
+  0%, 100% { 
+    opacity: 1; 
+    box-shadow: 0 0 15px rgba(255, 0, 0, 0.4);
+  }
+  50% { 
+    opacity: 0.9;
+    box-shadow: 0 0 40px rgba(255, 0, 0, 0.8);
+  }
+}
+
+.animate-neon-snake {
+  position: relative;
+  overflow: hidden;
+}
+
+.animate-neon-snake::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: conic-gradient(transparent, transparent, transparent, #ff0000);
+  animation: rotate-neon var(--neon-speed, 4s) linear infinite;
+}
+
+.animate-neon-snake-green {
+  position: relative;
+  overflow: hidden;
+}
+
+.animate-neon-snake-green::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: conic-gradient(transparent, transparent, transparent, #00ff00);
+  animation: rotate-neon var(--neon-speed, 4s) linear infinite;
+}
+
+@keyframes rotate-neon {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.digital-timer {
+  font-family: 'Courier New', Courier, monospace;
+}
+
+.bg-gaming-gradient {
+  background: radial-gradient(circle at center, rgba(255, 0, 0, 0.05) 0%, rgba(0, 0, 0, 0) 80%);
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #000;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #ff0000;
+}
+
+.animate-pulse-neon-yellow {
+  animation: pulse-neon-yellow 2s infinite;
+}
+
+@keyframes pulse-neon-yellow {
+  0%, 100% { box-shadow: 0 0 5px #facc15; }
+  50% { box-shadow: 0 0 15px #facc15; }
+}
